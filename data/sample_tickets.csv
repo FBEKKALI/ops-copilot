@@ -1,0 +1,11 @@
+ticket_id,created_at,message,status
+T-1001,2026-01-03,"My parcel arrived damaged and the box is crushed. I can send photos.",open
+T-1002,2026-01-04,"I was charged twice and need a refund urgently.",pending
+T-1003,2026-01-05,"The delivery is late. Can you tell me where my package is?",open
+T-1004,2026-01-06,"The product stopped working after two days. Very disappointed.",in progress
+T-1005,2026-01-07,"Thank you for the quick replacement, excellent service.",closed
+T-1006,2026-01-08,"I cannot sign in to my account after resetting my password.",open
+T-1007,2026-01-09,"The parcel contains a broken item and this is unacceptable.",pending
+T-1008,2026-01-10,"Please explain when my reimbursement will arrive.",closed
+T-1009,2026-01-11,"I am worried this damaged charger may be unsafe. Urgent.",open
+T-1010,2026-01-12,"Can I update the email address on my account?",closed
