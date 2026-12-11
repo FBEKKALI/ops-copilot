@@ -150,9 +150,6 @@ app/
  requirements.txt
 ```
 
-## Important positioning for your portfolio
-
-Describe this as a **production-oriented prototype**, not as a production system already deployed for a real client. In a client conversation, explain which components are demo-grade and what you would harden for their environment. Add a short screen recording showing ingestion → question with citations → analytics dashboard/API docs.
 
 ## License
 
