@@ -6,7 +6,7 @@ A portfolio-ready, end-to-end GenAI application that turns support tickets and b
 
 ## Dashboard preview
 
-![OpsCopilot dashboard preview](docs/images/ops-copilot-dashboard.png)
+![OpsCopilot dashboard preview](docs/images/Tableau de bord IA OpsCopilot.png)
 
 *Conceptual UI mockup for the portfolio. Metrics and example insights shown in the image are illustrative; the live dashboard displays values computed from the data loaded into the application.*
 
